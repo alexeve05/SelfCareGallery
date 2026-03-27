@@ -1,0 +1,90 @@
+[
+    {
+        "title": "Early Morning",
+        "image": "coverOne.jpg",
+        "time": 15,
+        "steps": [
+            "wash face",
+            "light skincare",
+            "brush/style hair",
+            "change into outfit"
+        ]
+    },
+    {
+        "title": "Before Bed",
+        "image": "coverTwo.jpg",
+        "time": 20,
+        "steps": [
+            "remove makeup",
+            "cleanse face",
+            "night time skincare",
+            "lip balm"
+        ]
+    },
+    {
+        "title": "Quick Refresh",
+        "image": "coverThree.jpg",
+        "time": 5,
+        "steps": [
+            "cold water on face",
+            "moisturizer",
+            "lip balm",
+            "comfy clothes"
+        ]
+    },
+    {
+        "title": "Post-Workout",
+        "image": "coverFour.jpg",
+        "time": 15,
+        "steps": [
+            "wash face",
+            "quick shower",
+            "skincare",
+            "hydrate"
+        ]
+    },
+    {
+        "title": "Everything Shower",
+        "image": "coverFive.jpg",
+        "time": 45,
+        "steps": [
+            "full shower",
+            "hair care",
+            "lotion",
+            "skincare"
+        ]
+    },
+    {
+        "title": "Stay-In Night",
+        "image": "coverSix.jpg",
+        "time": 30,
+        "steps": [
+            "shower",
+            "cozy clothes",
+            "tea and snack",
+            "relax"
+        ]
+    },
+    {
+        "title": "Sunday Reset",
+        "image": "coverSeven.jpg",
+        "time": 60,
+        "steps": [
+            "clean space",
+            "everything shower",
+            "fresh clothes",
+            "plan week"
+        ]
+    },
+    {
+        "title": "Before Work",
+        "image": "coverEight.jpg",
+        "time": 20,
+        "steps": [
+            "wash face",
+            "skincare",
+            "outfit",
+            "find keys"
+        ]
+    }
+]
